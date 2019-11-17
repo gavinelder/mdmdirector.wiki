@@ -1,5 +1,3 @@
-# Systemd configuration
-
 When you're just starting to use mdmdirector on a server, you might run
 
 ```shell
